@@ -1,0 +1,169 @@
+:root {
+  font-family: 'Noto Sans KR', sans-serif;
+  color: #2b2b2b;
+  background: #eff2f8;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.phone {
+  width: 360px;
+  height: 740px;
+  background: #f8f9fc;
+  border-radius: 14px;
+  box-shadow: 0 14px 30px rgba(10, 20, 40, 0.14);
+  overflow: hidden;
+  position: relative;
+}
+
+.top-header {
+  background: #f5f8fd;
+  border-bottom: 1px solid #e5ebf5;
+  padding: 10px 12px;
+}
+
+.month-row { display: flex; align-items: center; gap: 6px; }
+.icon-btn {
+  border: 0;
+  background: transparent;
+  color: #5f6470;
+  font-size: 14px;
+}
+.spacer { flex: 1; }
+
+.sub-tab-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 12px;
+}
+.sub-tab {
+  color: #77829a;
+  text-decoration: none;
+  padding-bottom: 6px;
+}
+.sub-tab.router-link-active {
+  color: #1e232d;
+  border-bottom: 2px solid #ff6f5f;
+}
+.muted { color: #a5adbc; }
+
+.totals-row {
+  display: flex;
+  justify-content: space-around;
+  font-size: 12px;
+  margin-top: 6px;
+}
+.totals-row p { margin: 4px 0 0; font-weight: 700; }
+.income { color: #3a95ec; }
+.expense { color: #ef6d5f; }
+
+.account-page { height: 100%; position: relative; }
+.log-area {
+  height: calc(100% - 188px);
+  padding: 10px;
+  overflow: auto;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #e9edf4;
+  border-radius: 10px;
+  padding: 12px;
+}
+.log-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+.day-cell {
+  height: 46px;
+  border: 1px solid #f0f3f8;
+  border-radius: 6px;
+  padding: 4px;
+}
+.day-cell.selected {
+  background: #273b80;
+  color: #fff;
+}
+
+.month-summary {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f4fa;
+  font-size: 13px;
+}
+
+.summary section { margin-bottom: 14px; }
+.excel-btn {
+  width: 100%;
+  border: 1px solid #dbe2ee;
+  border-radius: 8px;
+  height: 40px;
+  background: #f9fbff;
+}
+
+.fab {
+  position: absolute;
+  right: 16px;
+  bottom: 68px;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  border: none;
+  background: #ff6a5f;
+  color: #fff;
+  font-size: 26px;
+  box-shadow: 0 8px 18px rgba(239, 109, 95, 0.35);
+}
+
+.bottom-nav {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 56px;
+  background: #f4f6fb;
+  border-top: 1px solid #e4eaf5;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.bottom-item {
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  color: #8f99ad;
+  font-size: 12px;
+}
+.bottom-item.router-link-active { color: #ff6b62; }
+
+.placeholder-page {
+  height: 100%;
+  display: grid;
+  place-content: center;
+  gap: 8px;
+  text-align: center;
+}
+.go-account {
+  text-decoration: none;
+  background: #ff6a5f;
+  color: #fff;
+  border-radius: 999px;
+  padding: 10px 14px;
+}
